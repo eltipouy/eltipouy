@@ -108,9 +108,7 @@ Soy Cofundador de **Escuela Sarandí de Enfermería**, una institución educativ
 
 ---
 
-# 🛠️ Tecnologías
-
-## Tecnologías y herramientas
+# 🛠️ Tecnologías y herramientas
 
 | Área | Tecnologías |
 |---|---|

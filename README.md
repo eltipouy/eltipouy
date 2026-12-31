@@ -112,24 +112,28 @@ Soy Cofundador de **Escuela Sarandí de Enfermería**, una institución educativ
 
 | Área | Tecnologías |
 |---|---|
-| **Desarrollo** | C#, C++, JavaScript, TypeScript, PHP, Python, SQL |
-| **Frameworks y plataformas** | Unity, Unreal Engine, Moodle, Laravel, Node.js, Firebase, Supabase, Bitsy, Ren'Py|
+| **Desarrollo** | C#, C++, JavaScript, TypeScript, PHP, Python, SQL, Html |
+| **Frameworks y plataformas** | Unity, Unreal Engine, Moodle, Laravel, Node.js, Firebase, Supabase, Bitsy, RpgMaker, Tabletopia, Tabletop Simulator, Ren'Py|
 | **Inteligencia artificial** | OpenAI, Claude, Gemini, ElevenLabs, HeyGen |
-| **UX / Producto** | Figma, Adobe Creative Cloud, UX/UI, Design Systems, Product Design |
+| **UX / Producto** | Figma, Adobe Creative Cloud, UX/UI, Design Systems, Product Design, |
 | **Gestión** | Scrum, Agile, Jira, Trello |
+| **Arquitectura e integraciones** | APIs REST, Integración de sistemas, Bases de datos, Arquitectura cliente-servidor |
+| **Educación y LMS** | Moodle, Plataformas LMS, Gamificación, Diseño instruccional |
 ---
 
 # 🎯 Áreas de especialización
 
-- Desarrollo de Software
-- Ingeniería de Productos Digitales
-- Plataformas Educativas (EdTech)
-- Inteligencia Artificial
-- Gamificación
-- Desarrollo de Videojuegos
-- UX/UI
 - Arquitectura de Software
-- Gestión de Proyectos
+- Ingeniería de Productos Digitales
+- Plataformas Educativas y LMS (EdTech)
+- Gamificación y Serious Games
+- Desarrollo y Diseño de Videojuegos
+- Inteligencia Artificial Aplicada y Agentes
+- Integraciones y APIs
+- Experiencias XR (Realidad Virtual y Aumentada)
+- UX/UI y Diseño de Producto
+- Gestión de Proyectos y Liderazgo de Equipos
+- Diseño Instruccional y Docencia Universitaria
 - Transformación Digital
 
 ---

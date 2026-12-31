@@ -115,7 +115,7 @@ Soy Cofundador de **Escuela Sarandí de Enfermería**, una institución educativ
 | **Desarrollo** | C#, C++, JavaScript, TypeScript, PHP, Python, SQL, Html |
 | **Frameworks y plataformas** | Unity, Unreal Engine, Moodle, Laravel, Node.js, Firebase, Supabase, Bitsy, RpgMaker, Tabletopia, Tabletop Simulator, Ren'Py|
 | **Inteligencia artificial** | OpenAI, Claude, Gemini, ElevenLabs, HeyGen |
-| **UX / Producto** | Figma, Adobe Creative Cloud, UX/UI, Design Systems, Product Design, |
+| **UX / Producto** | Figma, Adobe Creative Cloud, UX/UI, Design Systems, Product Design |
 | **Gestión** | Scrum, Agile, Jira, Trello |
 | **Arquitectura e integraciones** | APIs REST, Integración de sistemas, Bases de datos, Arquitectura cliente-servidor |
 | **Educación y LMS** | Moodle, Plataformas LMS, Gamificación, Diseño instruccional |
